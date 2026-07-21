@@ -1,0 +1,121 @@
+/* Tidepool - 自定义样式 */
+
+/* Alpine.js 初始化前隐藏闪烁 */
+[x-cloak] {
+    display: none !important;
+}
+
+/* 页面切换过渡 */
+[x-show] {
+    transition: opacity 0.15s ease-in-out;
+}
+
+/* 统计卡片悬浮效果 */
+.stat-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+}
+
+/* 表格行悬浮 */
+tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+/* 侧边栏滚动条 */
+aside nav {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+aside nav::-webkit-scrollbar {
+    width: 4px;
+}
+
+aside nav::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+aside nav::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+}
+
+/* 输入框聚焦动画 */
+input:focus,
+select:focus,
+textarea:focus {
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* 按钮点击效果 */
+button:active:not(:disabled) {
+    transform: scale(0.97);
+}
+
+/* 加载动画 */
+@keyframes pulse-slow {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.loading-pulse {
+    animation: pulse-slow 1.5s ease-in-out infinite;
+}
+
+/* 模态框背景模糊 */
+.modal-backdrop {
+    backdrop-filter: blur(4px);
+}
+
+/* 响应式表格 */
+@media (max-width: 640px) {
+    table {
+        font-size: 0.75rem;
+    }
+
+    th, td {
+        padding: 0.5rem 0.75rem;
+    }
+}
+
+/* Toast 动画 */
+@keyframes slide-in-right {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.toast-enter {
+    animation: slide-in-right 0.3s ease-out;
+}
+
+/* 自定义滚动条（主内容区） */
+main {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+
+main::-webkit-scrollbar {
+    width: 6px;
+}
+
+main::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+main::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 3px;
+}
+
+main::-webkit-scrollbar-thumb:hover {
+    background-color: #94a3b8;
+}

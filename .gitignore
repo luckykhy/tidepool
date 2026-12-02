@@ -18,3 +18,25 @@ internal/db/test.txt
 # IDE
 .idea/
 .vscode/
+
+# Added by Portable GitHub upload
+node_modules/
+dist/
+build/
+out/
+target/
+coverage/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.sqlite
+*.sqlite3
+*.db
+*.log
